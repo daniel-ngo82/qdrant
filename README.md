@@ -1,0 +1,3 @@
+# Qdrant
+
+Windows reference.
